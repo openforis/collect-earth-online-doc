@@ -5,7 +5,7 @@ Collect Earth Online makes it easy for users to contribute to projects' data col
 
 If you are interested in learning how create and manage an institution, please see: :doc:`../institution/index`.
 
-Collect Earth Online (CEO) is available at https://collect.earth/.
+Collect Earth Online (CEO) is available at https://app.collect.earth/.
 
 Overview of the Data Collection section
 ----------------------------------------

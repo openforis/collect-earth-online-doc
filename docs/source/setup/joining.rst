@@ -20,12 +20,12 @@ A list of all institutions is displayed on the **Home** page. If you are logged 
 - Next to each institution’s name is the **[VISIT]** button. Clicking on this will open the **Institution** page.
 - On any Institution info page, you can find:
 
-   - The institution’s logo, which when clicked will take you to the institution’s website link,
-   - The institution’s name,
-   - A short description of the institution,
-   - Imagery feeds available to the institution,
-   - The institution’s projects, and
-   - A list of all registered users associated with the institution.
+  - The institution’s logo, which when clicked will take you to the institution’s website link,
+  - The institution’s name,
+  - A short description of the institution,
+  - Imagery feeds available to the institution,
+  - The institution’s projects, and
+  - A list of all registered users associated with the institution.
 
 Request to join an institution
 ------------------------------
