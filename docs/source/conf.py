@@ -7,9 +7,9 @@
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
 project = 'Collect Earth Online'
-copyright = '2025, Collect Earth Online team'
+copyright = '2026, Collect Earth Online team'
 author = 'Collect Earth Online team'
-release = 'v prod-2025-11-26'
+release = 'v prod-2026-11-10'
 
 # -- Path setup ----------------------------------------------------------------
 import sys, os
@@ -91,8 +91,8 @@ email_automode = True
 
 html_theme_options = {
     "logo": {
-        "image_light": "_static/ceo-logo.png",
-        "image_dark": "_static/ceo-logo.png",
+        "image_light": "_static/ceo-logo-new.png",
+        "image_dark": "_static/ceo-log-new-dm.png",
     },
     "header_links_before_dropdown": 7,
     "navigation_with_keys": False,
@@ -129,7 +129,7 @@ html_theme_options = {
 # -- option for the favicon extension ------------------------------------------
 
 favicons = [
-    {"rel": "apple-touch-icon", "href": "apple-touch-icon.png"},
+    {"rel": "CEO_Emblem", "href": "CEO_Emblem.png"},
     {"href": "favicon-32x32.png"},
     {"href": "favicon-16x16.png"},
 ]
