@@ -1,5 +1,5 @@
 pydata-sphinx-theme
-Sphinx<=8.2.3
+Sphinx<=9.2.0
 sphinx-notfound-page>=0.6
 sphinx-design
 git+https://github.com/sphinx-contrib/youtube.git
