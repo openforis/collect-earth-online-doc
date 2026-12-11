@@ -71,8 +71,8 @@ html_context = {
     "default_mode": "auto",
 }
 html_static_path = ['_static']
-html_css_files = ["css/custom.css", "https://unpkg.com/leaflet@1.7.1/dist/leaflet.css"]
-html_js_files = ["https://unpkg.com/leaflet@1.7.1/dist/leaflet.js", "js/custom.js"]
+#html_css_files = ["css/custom.css", "https://unpkg.com/leaflet@1.7.1/dist/leaflet.css"]
+#html_js_files = ["https://unpkg.com/leaflet@1.7.1/dist/leaflet.js", "js/custom.js"]
 
 # -- Option for Latex output ---------------------------------------------------
 
