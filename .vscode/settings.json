@@ -2,6 +2,7 @@
     "esbonio.sphinx.confDir": "",
     "cSpell.words": [
         "QGIS",
-        "SAMPLEID"
+        "SAMPLEID",
+        "sphinxcontrib"
     ]
 }
