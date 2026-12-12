@@ -92,7 +92,7 @@ email_automode = True
 html_theme_options = {
     "logo": {
         "image_light": "_static/ceo-logo-new.png",
-        "image_dark": "_static/ceo-log-new-dm.png",
+        "image_dark": "_static/ceo-logo-new-dm.png",
     },
     "header_links_before_dropdown": 7,
     "navigation_with_keys": False,
