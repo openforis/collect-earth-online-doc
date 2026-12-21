@@ -13,7 +13,7 @@ Data collection for Standard projects follows four basic steps:
 The analysis screen
 -------------------
 
-First, go to a plot. You can click the **[Go to first plot]** button or select a plot from the map, depending on your project. CEO will load the plot and enable you to start collecting data.
+First, go to a plot. You can click the **[Start Collecting]** button or select a plot from the map, depending on your project. CEO will load the plot and enable you to start collecting data.
 
 Now we will familiarize ourselves with the analysis screen. 
 
@@ -38,7 +38,7 @@ On the left hand side is the map window:
    
    You can change the color of the sample points without answers from black to white by selecting the corresponding color radio button next to “Unanswered Color” on the right-hand panel.
 
-3. You can zoom in and out using the blue + and – buttons in the upper left-hand corner of the map window, or by scrolling your mouse wheel.
+3. You can zoom in and out using the + and – buttons in the bottom right-hand corner of the map window, or by scrolling your mouse wheel.
 4. Information about the imagery source is shown at the bottom left of the screen.
 
 .. _options-and-survey-questions:
@@ -56,7 +56,7 @@ As an institution Member, the **Navigate:** dropdown menu allows you to choose b
 - **Unanalyzed Plots**: This option allows you to collect data on unanalyzed plots to contribute to your project.
 - **Analyzed plots**: Review your previously analyzed plots. This option will allow you to correct mistakes etc. for previously analyzed plots.
 - **Flagged plots**: Review plots you have flagged.
-- **Similar Plots**: If enabled by your administrator, this option allows you to navigate to plots that are similar to the current plot based on satellite imagery from the reference year. When enabled, CEO will automatically serve the most similar available plot next. Users can switch back to standard navigation at any time. This option may not be available for all projects. 
+- **Similar Plots**: If enabled by your administrator, this option allows you to navigate to plots that are similar to the current plot based on satellite imagery from the reference year. When enabled, CEO will automatically serve the most similar available plot next. Users can switch back to standard navigation at any time. This option may not be available for all projects, and will be greyed out if not enabled.
 
 .. figure:: ../_images/preparing7v2.png
    :alt: Institution member navigation options.
@@ -84,11 +84,8 @@ Some of these options may not be available, depending on the settings of your pr
 
 **External Tools Options**
 
-- Click **[Re-Zoom]** to return your focus to the focus plot
 - **Click [GeoDash]** to open the **Geo-Dash** pane with additional information about the plot, if it is available for the project (For more detail see :doc:`geodash`).
-- **[Hide Samples]**: This button will hide the sample points in the map window. This can be useful if you want to see the plot without the sample points obscuring the imagery.
-- **[Hide Boundary]**: This button will hide the boundary of the plot in the map window.
-- You can click **[Download Plot KML]** to download a KML file with the plot information. Downloading the KML allows you to transfer the plot information to another program, such as Google Earth Desktop. Importantly, the KML functionality allows users to determine the coordinates (latitude and longitude) at which points of interest are located.
+- Click **[Download Plot KML]** to download a KML file with the plot information. Downloading the KML allows you to transfer the plot information to another program, such as Google Earth Desktop. Importantly, the KML functionality allows users to determine the coordinates (latitude and longitude) at which points of interest are located.
 
  .. figure:: ../_images/preparing9-1.png
     :alt: External tools option.
@@ -96,18 +93,13 @@ Some of these options may not be available, depending on the settings of your pr
     :align: center
 
 - The **[Go to GEE Script]** button may or may not be present on your dashboard. If it is present, it will take you to an Earth Engine Apps website displaying additional data about the plot. You can learn more about this feature in the :doc:`/collection/advanced` section of the documentation.
-- Click **[Interpretation Instructions]** to open a pop-up window with instructions on how to collect data for the project. These instructions are provided by the administrators leading the project. This information can be useful if you are unsure how to answer the survey questions.
+- Click **[Learning Material]** to open a pop-up window with instructions on how to collect data for the project. These instructions are provided by the administrators leading the project. This information can be useful if you are unsure how to answer the survey questions.
 - You can click **[Google Earth Web]** to open the plot in Google Earth's web interface. Similar to Google Earth Desktop, you can use Google Earth's historical imagery to view changes over time and gain additional context for your analysis. To turn on historical imagery in Google Earth Web, click on the Layers icon in the lower right and toggle the Historical Imagery option. Your administrator may also set up a Reference Project for you to use. This can also be accessed under the Layers menu.
 
-
-**Plot Information**
-
-If your administrator has set up the project to include plot information, you will see a **Plot Information** panel. This panel contains relevant information about the plot that your administrator has included. This section is collapsed by default, but you can click on the **[Plot Information]** arrow button to expand it.
-
-.. figure:: ../_images/preparing9-2.png
-   :alt: Plot information panel.
-   :width: 60%
-   :align: center
+Within the map you can also:
+- Click **[Re-Zoom]** to return your focus to the focus plot
+- **[Hide Samples]**: This button will hide the sample points in the map window. This can be useful if you want to see the plot without the sample points obscuring the imagery.
+- **[Hide Boundary]**: This button will hide the boundary of the plot in the map window.
 
 **Imagery Options**
 
@@ -125,7 +117,8 @@ If your administrator has set up the project to include plot information, you wi
    
    Some imagery servers are slow. Please be patient when switching to sources like Planet Daily, since their servers can take about 30 seconds to respond to queries sent by the CEO platform.
 
-- The **[Enable Map Grid]** button will add a grid to the map window that changes size depending on the level of zoom. This can be useful for orienting yourself in the map window and for determining the size of the sample plot. This grid function can help data collectors estimate things like percent land cover for plots and samples.
+- The **[Map Grid]** button will add a grid to the map window that changes size depending on the level of zoom. This can be useful for orienting yourself in the map window and for determining the size of the sample plot. This grid function can help data collectors estimate things like percent land cover for plots and samples.
+- The **Unanswered Color** radio button changes the color of the sample points.
 
 .. figure:: ../_images/preparing10-1.png
    :alt: The map grid. Grid overlay changes size depending on the level of zoom.
@@ -142,26 +135,26 @@ If your administrator has set up the project to include plot information, you wi
   :align: center
 
 - Each project has a different set of numbered survey questions (in the example only “1” question is in the project).
-- You can navigate between questions using the forward and back arrows or the numbers.
-- The **Unanswered Color** radio button changes the color of the survey points.
+- You can navigate between questions using the arrows or question titles.
+- If the project has multiple samples, you can click **[Select All Samples]** to easily select every sample.   
 - Your project may have a **Plot Confidence** slider. There is also an optional comment box to describe your plot confidence.
-- The **Save** button will save your survey answers and move on to the next point (it only becomes active when all points have been interpreted).
+- The **Save & Continue** button will save your survey answers and move on to the next point (it only becomes active when all points have been interpreted).
 - **Flag Plot** is used when a survey question cannot be answered, either because the imagery is not of high enough quality or there is another problem; this will advance to the next plot. When you flag a plot, a text box will appear so that you can type in why you flagged the plot. For example, you might write “Cloud” if there is a cloud in the imagery over the plot.
 - **Clear All** erases all your survey question answers for this plot.
-- **Quit** will return you to CEO’s **Home** page. If you try to leave the page without saving your answers, you will receive a warning and reminder to save your answers if appropriate.
+- **Exit** will return you to CEO’s **Home** page. If you try to leave the page without saving your answers, you will receive a warning and reminder to save your answers if appropriate.
 
 **Survey questions with user-drawn samples**
 
 - Your project may have been set up to allow for user drawn samples.
-- If so, you will see two icons under **Survey Questions**, a question mark and a pencil.
-- When you have the question mark selected, the Survey Question interface will work as we just discussed.
+- If so, you will see a **Sample Drawing Tool** with options for a Point, LineString, or Polygon tool. 
+- Select a tool and click directly on the map to begin drawing. Modify drawings by holding Ctrl and click and drag the drawing. Delete features by holding Ctrl and right-click.
+- Once you finish drawing, click **[Save samples]**. You may then answer **Survey Questions** for your user-drawn samples.
+- If you do not wish to save your samples, click **[Discard samples]**
 
 .. figure:: ../_images/preparing12.png
    :alt: Survey question pane with the option of user-drawn samples.
    :width: 60%
    :align: center
-
-- However, if you select the pencil icon, you will see the options that allow you to draw different points, lines, and polygons on the map.
 
 .. figure:: ../_images/preparing13.png
    :alt: Adding user-drawn samples.
@@ -169,6 +162,15 @@ If your administrator has set up the project to include plot information, you wi
    :align: center
 
 - You can switch between the different shapes by clicking on their respective icons. Note that your project administrator may have restricted the types of geometries (point, line, polygon) that you can create.
+
+**Plot Information**
+
+If your administrator has set up the project to include plot information, you will see a **Plot Information** panel. This panel contains relevant information about the plot that your administrator has included. This section is collapsed by default, but you can click on the **[Plot Information]** arrow button to expand it.
+
+.. figure:: ../_images/preparing9-2.png
+   :alt: Plot information panel.
+   :width: 60%
+   :align: center
 
 Geo-Dash
 ^^^^^^^^
@@ -187,9 +189,10 @@ Now it is time to contribute to a project. Make sure you have clicked on **Go to
 
    - To select a *single* sample point, click on it with the left mouse key.
    - To select *several* sample points, click on them while keeping the Shift key pressed down.
-   - To select *all* points in the sample or all points in a rectangle, hold down Ctrl, then click, hold, and drag in the map window to draw your rectangle.
+   - To select *multiple* sample points in a rectangle, hold down Ctrl, then click, hold, and drag in the map window to draw your rectangle around the samples you wish to select. You will then have the option [Invert Sample Selection] to reverse the selection to all unselected samples.  
+   - To select *all* samples in the plot, click [Select All Samples]
 
-4. When your sample points are marked in blue, you can assign them a sample value by clicking on the suitable value in the legend to the right of the map window. The sample points are then marked in the color of the value class. Here, these sample points are not forest (shrubland), so we select Other.
+4. When your sample points are marked in blue, you can assign them a sample value (answer) by clicking on the suitable value in the legend to the right of the map window. The sample points are then marked in the color of the value class. Here, these sample points are not forest (shrubland), so we select Other.
 
    .. figure:: ../_images/collect1.png
       :alt: Selecting an answer.
@@ -201,11 +204,13 @@ Now it is time to contribute to a project. Make sure you have clicked on **Go to
    - Try zooming out to gather context clues from the landscape.
    - If you make a mistake and assign the wrong value to a point or points, you can reselect the points & change the assigned sample value.
 
-5. If there is a second survey question, click on  **[2]** or the **[Right arrow]**. Read this question & the answers, reselect the points and assign them the correct secondary attributes.
-6. Your project may have “rules,” which help ensure that all answers are logically consistent.
+5. If there is a second survey question, click on the next question to open it. Read this question & the answers, reselect the points and assign them the correct secondary attributes.
+6. Some projects have "child" questions, which only appear based on previous answers. The samples you've selected in the "parent" question will stay selected for the child question.
+7. Your project may have “rules,” which help ensure that all answers are logically consistent.
 
    - If your project has rules for a survey question, there will be a clipboard icon next to the question text.
    - You can hover over the clipboard icon to see the rules.
+.. TODO - either remove the "clipboard" section, or edit it if we add the feature (or similar) back
 
    .. figure:: ../_images/collect2.png
       :alt: Mouseover the clipboard icon to see the rules.
@@ -219,20 +224,19 @@ Now it is time to contribute to a project. Make sure you have clicked on **Go to
       :width: 80%
       :align: center
 
-7. Your project may have a confidence slider. If this feature is enabled, simply choose the percentage value that best represents your confidence in your answers, where 100 is totally confident.
-8. Continue until all sample points have been assigned a value for all survey questions.
-9. Then, click on **[Save]**. You will receive an error message if you have not answered all of the questions.
-10. The next plot for analysis shows up automatically.
-11. When all plots are classified, a pop-up window appears to inform you that all sample plots of your project are analyzed.
+8. Your project may have a confidence slider. If this feature is enabled, simply choose the percentage value that best represents your confidence in your answers, where 100 is totally confident.
+9. Continue until all sample points have been assigned a value for all survey questions.
+10. Once all required questions for all samples have been answered, as indicated with the green checkmark, you can click [Save & Continue] and go to the next plot.
+11. The next plot for analysis shows up automatically.
+12. When all plots are classified, a pop-up window appears to inform you that all sample plots of your project are analyzed.
 
 User-drawn samples
 ------------------
 
 For projects with user-drawn samples, you will need to first draw yoursamples before you can answer questions about them. Note that your project administrator may have limited the types of geometries (e.g. points, lines, or polygons) you can draw.
 
-1. First, click on the **[pencil icon]**.
-2. Now, select **[Point]**, **[Line]**, or **[Polygon]** tool as needed for the project.
-3. To start drawing, simply click on the map.
+1. First, click which tool you want to use: **[Point]**, **[Line]**, or **[Polygon]** tool. 
+2. To start drawing, simply click on the map.
 
    - For points, click once for each point you would like to add.
    - For lines, click once for each vertex you would like to draw. To complete the line, right click or double click.
@@ -240,7 +244,8 @@ For projects with user-drawn samples, you will need to first draw yoursamples be
 
 4. To modify an existing feature, hold CTRL and click to drag.
 5. To delete a feature, hold CTRL and right click on it.
-6. To save your drawn shapes, switch back to the question mode.
+5. To save your drawn shapes, click **[Save samples]**
+6. Click **[Discard samples]** to remove all unsaved drawings.
 
    .. figure:: ../_images/collect4.png
       :alt: User drawn shapes example.

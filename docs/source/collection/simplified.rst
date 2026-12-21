@@ -26,7 +26,7 @@ Before you can start collecting data, you must agree to the terms and conditions
 The analysis screen
 -------------------
 
-First, make sure you click the **[Go to first plot]** button.
+First, make sure you click the **[Start Collecting]** or **[Go to Plot]** button.
 
 Now we will familiarize ourselves with the analysis screen. 
 
@@ -50,7 +50,7 @@ In the center is the map window:
    
    You can change the color of sample points that don't have answers from black to white by selecting the corresponding color radio button next to “Unanswered Color” on the right-hand panel.
 
-- You can zoom in and out using the blue + and – buttons in the upper left-hand corner of the map window, or by scrolling your mouse wheel.
+- You can zoom in and out using the + and – buttons in the bottom right-hand corner of the map window, or by scrolling your mouse wheel.
 - Information about the imagery source is shown at the bottom of the screen.
 
 
@@ -65,22 +65,40 @@ The navigation options are disabled for Simplified projects.
 
 **External Tools options:**
 
-- Click **[Re-Zoom]** to return your focus to the entire Area of Interest.
-- Click **[GeoDash]** to open the **GeoDash** pane with additional information about the plot, if it is available for the project (For more detail see :doc:`geodash`).
-- You can click **[Download Plot KML]** to download a KML file with the information of any samples you have drawn. Downloading the KML allows you to transfer the plot information to another program, such as Google Earth Desktop. Importantly, the KML functionality allows users to determine the coordinates (latitude and longitude) at which points of interest are located.
-- The **[Go to GEE Script]** button may or may not be present on your dashboard. If it is present, it will take you to an Earth Engine Apps website displaying additional data about the plot.
+Depending on the project settings, there will be certain External Tools available to you. These allow you to use tools outside of CEO to help with your interpretation.
 
-  - This screen will have 6 panels. On the far left, there is a Sentinel 2 composite of the last 12 months. They are colored as infrared color composite (near infrared, mid infrared, red). Reddish brown is forest, agriculture, grass, and shrubs are a lighter shade of orange. Water is purple, and urban areas are shades of blue and green.
-  - In the center are Landsat 8 and Landsat 7 Color Yearly mosaics, with a slider so you can choose between years.
-  - On the right are NDVI graphs of the plot from MODIS, Landsat 7/8, and Sentinel 2. For the Landsat 7/8 and Sentinel graphs, you can click a point on the graphs to load specific images in the left and center panels.
+- **Click [Open GeoDash]** to open the **Geo-Dash** window with additional information about the plot, if it is available for the project (For more detail see :doc:`geodash`).
+- Click **[Download Plot KML]** to download a KML file with the plot information. Downloading the KML allows you to transfer the plot information to another program. Importantly, the KML functionality allows users to determine the coordinates (latitude and longitude) at which points of interest are located.
 
-- Click **[Interpretation Instructions]** to open a pop-up window with instructions on how to collect data for the project. These instructions are provided by the administrators leading the project. This information can be useful if you are unsure how to answer the survey questions.
+ .. figure:: ../_images/preparing9-1.png
+    :alt: External tools option.
+    :width: 60%
+    :align: center
+
+- The **[Go to GEE Script]** button may or may not be present on your dashboard. If it is present, it will take you to an Earth Engine Apps website displaying additional data about the plot. You can learn more about this feature in the :doc:`/collection/advanced` section of the documentation.
+- Click **[Learning Material]** to open a pop-up window with instructions on how to collect data for the project. These instructions are provided by the administrators leading the project. This information can be useful if you are unsure how to answer the survey questions.
+- Click **[Go To Google Earth Web]** to open the plot in Google Earth's web interface. Similar to Google Earth Desktop, you can use Google Earth's historical imagery to view changes over time and gain additional context for your analysis. To turn on historical imagery in Google Earth Web, click on the Layers icon in the lower right and toggle the Historical Imagery option. Your administrator may also set up a Reference Project for you to use. This can also be accessed under the Layers menu.
+
+Within the map you can also:
+- Click **[Re-Zoom]** to return your focus to the focus plot
+- **[Hide Samples]**: This button will hide the sample points in the map window. This can be useful if you want to see the plot without the sample points obscuring the imagery.
+- **[Hide Boundary]**: This button will hide the boundary of the plot in the map window.
 
 **User-drawn samples**
 
-- Simplified projects rely on user drawn samples. You will need to draw points, lines, or polygons on the map before you can answer the survey questions.
-- There are two icons under **Survey Questions**, a question mark and a pencil.
-- For simplified projects, the **[pencil icon]** is selected by default. You will see the options that allow you to draw different points, lines, and polygons on the map.
+Simplified projects rely on user drawn samples. You will need to draw points, lines, or polygons on the map before you can answer the survey questions.
+
+1. When you want to start drawing samples, click which tool you want to use: **[Point]**, **[Line]**, or **[Polygon]** tool. 
+2. To start drawing, simply click on the map.
+
+   - For points, click once for each point you would like to add.
+   - For lines, click once for each vertex you would like to draw. To complete the line, right click or double click.
+   - For polygons, click once for each vertex you would like to draw. To complete the shape, click on your first vertex or double click.
+
+3. To modify an existing feature, hold CTRL and click to drag.
+4. To delete a feature, hold CTRL and right click on it.
+5. To save your drawn shapes, click **[Save samples]**
+6. Click **[Discard samples]** to remove all unsaved drawings.
 
 .. figure:: ../_images/preparing13.png
    :alt: Adding user-drawn samples.
@@ -88,7 +106,6 @@ The navigation options are disabled for Simplified projects.
    :align: center
 
 - You can switch between the different shapes by clicking on their respective icons. Note that the project administrator may have restricted the types of geometries (point, line, polygon) that you can create.
-- You can swithch modes by clicking on the **[question mark]**. Then, the Survey Question interface will work as discussed below.
 
 .. figure:: ../_images/preparing12.png
    :alt: Survey question pane with the option of user-drawn samples.
@@ -105,10 +122,10 @@ The navigation options are disabled for Simplified projects.
   :align: center
 
 - Each project has a different set of numbered survey questions (in the example only “1” question is in the project).
-- You can navigate between questions using the forward and back arrows or the numbers.
+- You can navigate between questions by clicking on the arrows or the question title.
 - The **[Unanswered Color]** radio button changes the color of the survey shapes.
-- The **[Save]** button will save your survey answers (it only becomes active when all shapes have been interpreted).
-- **[Quit]** will return you to CEO’s **Home** page. If you try to leave the page without saving your answers, you will receive a warning and reminder to save your answers if appropriate.
+- The **[Save & Continue]** button will save your survey answers (it only becomes active when all shapes have been interpreted).
+- **[Exit]** will return you to CEO’s **Home** page. If you try to leave the page without saving your answers, you will receive a warning and reminder to save your answers if appropriate.
 
 **Imagery Selection Pane**
 
