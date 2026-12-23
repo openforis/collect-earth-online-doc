@@ -3,6 +3,15 @@ Imagery Selection
 
 In the Imagery Selection pane, you can change the default basemap imagery and the imagery basemaps that are available to users in data collection. Your users can switch between all the available imagery layers during analysis.
 
+Preview Imagery
+---------------
+
+Use this dropdown option to preview the imagery in the map on the right. This can help select which imagery will be appropriate for your project. Some imagery may require extra load times. If imagery is taking a long time to load, zoom in and out using the mouse scroll wheel.
+
+.. warning::
+
+    Use caution if you are using paid-for Institution Imagery, as this may incur costs. 
+
 Default Imagery
 ---------------
 
@@ -43,4 +52,4 @@ Public Institution Imagery
     :align: center
     :width: 70%
 
-Click **[Next]** when you are finished.
+Click **[Continue]** when you are finished.
