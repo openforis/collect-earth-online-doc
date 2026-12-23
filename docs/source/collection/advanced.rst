@@ -125,3 +125,81 @@ If you click on the project name, it will show the number and percent of plots c
    :alt: Clicking on the project name shows project information.
    :width: 70%
    :align: center
+
+Using CEO with Google Earth (Web)
+---------------------------------
+
+Google Earth Desktop will be deprecated in 2027, however CEO works well with Google Earth Web! Google Earth Web includes features that improve options for CEO users. 
+
+There are a few different ways that you can interact with Google Earth Web, from easy to advanced:
+
+1. Go to Google Earth Web (Easy)
+   - Simple button the data collection page that takes you to the plot location in Google Earth Web: **[Go to Google Earth Web]**
+   - No account required
+   - No plot information is transferred. You will only see the location of the imagery. 
+   - You can use the measurement tools or view historical imagery.
+
+.. figure:: ../_images/advanced_gew-1.png
+   :alt: View plot location in Google Earth Web
+   :align: center
+   :width: 100%
+
+2. Single KML + NO Google account
+   - Download KML of plot from CEO using **Download Plot KML** as normal.
+   - Open Google Earth Web and click **Open local KML file**
+   - Then select the KML file you just downloaded
+   - You can use the measurement tools and view historical imagery
+
+.. figure:: ../_images/advanced_gew-2.png
+   :alt: Menu options for local KML files
+   :width: 40%
+   :align: center
+
+.. figure:: ../_images/advanced_gew-3.png
+   :alt: View local KML in Google Earth Web, no Google account
+   :align: center
+   :width: 100%
+
+3. Single KML + Google account
+   - Download KML of plot from CEO, as normal
+   - Open Google Earth Web, click **Import file** or **Open local KML file** 
+   - Select the KML you just downloaded
+   - If you used **Import file**, you can create a map project, control names and appearances of your plots, and more
+   - You can use the measurement tools or view historical imagery.
+
+.. figure:: ../_images/advanced_gew-2.png
+   :alt: Menu options for local KML files
+   :width: 40%
+   :align: center
+
+.. figure:: ../_images/advanced_gew-5.png
+   :alt: View local KML in Google Earth Web, with custom names and plot symbology
+   :align: center
+   :width: 100%
+
+4. Project KML + Google Account (Advanced)
+   - Administrator creates a KML, GeoJSON, or SHP file with all the plots from the project.
+   - Easily do this from the **Project overview page > Project Actions > Export Data menu.**
+
+.. figure:: ../_images/advanced_gew-6.png
+   :alt: Export shapefile in CEO
+   :width: 50%
+   :align: center
+
+   - Open Google Earth Web and click **Import file > Upload from device.**
+   - Select the **Map features** option (Data layer can be used but SHP is currently buggy).
+
+.. figure:: ../_images/advanced_gew-7.png
+   :alt: Add data as Map features in Google Earth Web
+   :align: center
+   :width: 100%
+
+   - All of the plots will now be shown in Google Earth Web as a project. 
+   - Navigate between plots by double clicking on them directly or three dots > Zoom to fit.
+   - You can use the measurement tools and view historical imagery.
+   - As an administrator, you can also set up a project using these steps and share it out with your data collectors.
+
+**More resources**
+- `Migrate from the desktop app to Google Earth web  |  Google for Developers <https://developers.google.com/maps/documentation/earth/migrate-from-desktop>`__
+- `Understand data types in Google Earth  |  Google for Developers <https://developers.google.com/maps/documentation/earth/projects-kml>`__
+- `Import data into Google Earth  |  Google for Developers <https://developers.google.com/maps/documentation/earth/import-data>`__
