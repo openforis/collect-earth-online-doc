@@ -25,25 +25,87 @@ The instructions below assume you are starting on your **Institution** page and 
 The Create Project Wizard
 -------------------------
 
-In the **Projects** tab on your Institution page, click **[Create New Project]**. This will bring you to the Create Project wizard.
+In the **Projects** tab on your Institution page, click **[Add New Project]**. This will bring you to the Create Project wizard.
 
 .. figure:: ../_images/project1.png
     :alt: Create New Project button
     :align: center
     :width: 50%
 
-The wizard comprises 6 parts: Project Overview, Imagery Selection, Plot Design, Sample Design, Survey, and Rules.
+.. TODO: Replace image
+
+The first step is to determine the **Project Setup**. You have three options:
+1. Create new project. 
+2. Select from an existing template
+3. Import Collect Earth Project
+
+.. TODO: Add image of Project Setup
+
+Create new project
+------------------
+
+This allows you to create a project entirely from scratch. The wizard comprises 8 parts: Project Overview, Imagery Selection, Project Boundary, Plot Generation, Sample Design, Survey Questions, Survey Rules, and Review Project.
 
 .. figure:: ../_images/project2.png
     :alt: The Project Wizard
     :align: center
     :width: 70%
 
-Each of these parts is described in detail below. You can navigate between the different parts of the wizard using the tabs at the top of the page or the **[Next]** and **[Back]** buttons at the bottom of the page. You can also click **[Save Draft]** to save your progress and return to the wizard later. The **[Cancel]** button will take you back to your Institution page without saving any changes you have made in the wizard.
+.. TODO: Replace image 
 
-Finally, on the **Plot Design**, **Sample Design**, and **Survey Questions** tabs, you can click on the grey **[Save]** button to save your project as a draft. This will allow you to return to the project later and continue editing it. CEO will save your draft project for 7 days. If you do not return to the project within 7 days, it will be deleted. 
+Each of these parts is described in detail in the following sections. You can navigate between the different parts of the wizard using the tabs at the top of the page or the **[Continue]** and **[Back]** buttons at the bottom of the page. You can also click **[Save Draft]** to save your progress and return to the wizard later. The **[Exit]** button will take you back to your Institution page without saving any changes you have made in the wizard.
 
-.. figure:: ../_images/project2-1.png
-    :alt: Save Draft button
-    :align: center
-    :width: 50%
+.. TODO: Add image 
+
+.. _templates:
+
+Use a Project Template (Optional)
+---------------------------------
+
+This feature is used to copy all the information—including project info, area, and sampling design—from an existing published project to a new project. This is useful if you have an existing project you want to duplicate for another year or location, or if you are iterating through project design. For a template, you may use any available published or closed project from your institution. You cannot use deleted projects. You cannot use another institution’s private project but you can use another institution’s public project (any website visitor or CEO user). For more on project privacy settings, see **Visibility** below.
+
+- Click on the **Show Public Projects** checkbox if you would like to view all public projects in CEO that you can use as a template. If you do not check this box, you will only see your institution’s projects.
+
+  .. figure:: ../_images/project3.png
+     :alt: Public projects
+     :align: center
+     :width: 50%
+.. TODO: Replace image
+
+- **Template Filter (Name or ID)**: To filter the projects, type in a keyword in an existing project’s name or the Project ID Number. You can find the Project ID number by navigating to the project you want to copy and looking at the URL.
+
+  .. figure:: ../_images/project4.png
+      :alt: Find the project ID
+      :align: center
+      :width: 50%
+.. TODO: Replace image
+
+- Then click on the dropdown menu under **Select Template Project** and click on the project’s name.
+
+  .. figure:: ../_images/project5.png
+      :alt: Select Prject
+      :align: center
+      :width: 70%
+.. TODO: Replace image
+
+- When you find the project that you would like to use as a template, click on the project name, then click **Select** to load the template information.
+
+ .. note::
+
+    If you select a project under **Select Template**, and then if you clear the project selection the Imagery Preview in the next section may display only gray/white. Change the **Default Imagery** to any other source and then back to the source you are interested in and the basemap will reappear.
+
+- Loading a template will create two checkboxes under the Project Overview step:
+  - If **Use template plot design** is checked, the Plot Generation section will only display an overview of the number of plots, etc. Uncheck this box to change those parameters.
+  - **Use template widgets** refers to Geo-Dash options covered in :doc:`geodash`.
+
+Import Collect Earth Project (Optional)
+---------------------------------------
+
+You can also import an existing Collect Earth desktop project. This is useful if you have a project that was created in the desktop version of Collect Earth and you want to import it into CEO. This will open a new window where you can upload your existing project file. The file should be a .cep file, which is the format used by Collect Earth. Once you have selected the file, click **[Upload]** to upload it to CEO. CEO will then import the project and create a new project in your institution with the same name and description as the original project. You can then edit the project as needed.
+
+.. figure:: ../_images/project5-1.png
+   :alt: Import Collect Earth Project option in the project wizard.
+   :align: center
+   :width: 50%
+.. TODO: Replace image
+

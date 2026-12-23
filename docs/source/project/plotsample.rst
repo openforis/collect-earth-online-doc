@@ -1,5 +1,5 @@
-Plot Design
-===========
+Project Boundary & Plot Design
+==============================
 
 Plot Design Background
 ----------------------
@@ -17,6 +17,29 @@ Another type of sampling is **systematic gridded sampling**. This is a grid of p
 There are two main approaches for specifying an area of interest (AOI) and sampling design: 1. using CEO’s built-in system and 2. Creating a sample in another program (QGIS, ArcGIS, etc.) and importing it into CEO. We will first discuss the built-in sampling design, and then discuss uploading your own sample as a .csv or .shp file. 
 
 .. split document here
+
+Project Boundary
+----------------
+
+The **Project Boundary** establishes the broad area of interest (AOI) for your project. There are three ways to set the boundary of the project:
+
+1. Draw Project Boundary on Map
+- Use this option if you would like to define a large, retangular area. 
+- To use this option, move the map to your desired location by clicking and dragging to pan, and using the mouse scroll wheel to zoom in and out.
+- When you are at your desired region, **hold ctrl, click, and drag a box around the project boundary**
+- Click **Continue** to proceed to the next step. 
+
+2. Define AOI from plots file
+- This option lets you use the plots file (SHP, CSV or GeoJSON) to define the project area. 
+- The project boundary will be automatically generated based on the plots file.
+- No extra configuration required. Select this step, and click **Continue**
+
+3. Define AOI with .shp file
+- Use this option if you have a specific project boundary for your project. 
+- Upload a **shapefile that includes a zipped folder with the SHP, SHX, DBF, and PRJ files**. 
+- You can use a single-part or multi-part shapefile
+- The plots will be defined in the next step
+
 
 Plot Design: CEO’s built in system
 ----------------------------------
