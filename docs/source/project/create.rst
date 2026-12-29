@@ -25,14 +25,14 @@ The instructions below assume you are starting on your **Institution** page and 
 The Create Project Wizard
 -------------------------
 
-In the **Projects** tab on your Institution page, click **[Add New Project]**. This will bring you to the Create Project wizard.
+In the **Projects** tab on your Institution page, click **[Add New Project]**. This will bring you to the Create Project wizard. This option is only available if you are an Adminstrator of an Institution. 
 
 .. figure:: ../_images/project1.png
     :alt: Create New Project button
     :align: center
     :width: 50%
 
-.. TODO: Replace image
+.. TODO: Replace image of "Create new project" button
 
 The first step is to determine the **Project Setup**. You have three options:
 1. Create new project. 
@@ -44,25 +44,26 @@ The first step is to determine the **Project Setup**. You have three options:
 Create new project
 ------------------
 
-This allows you to create a project entirely from scratch. The wizard comprises 8 parts: Project Overview, Imagery Selection, Project Boundary, Plot Generation, Sample Design, Survey Questions, Survey Rules, and Review Project.
+This allows you to create a project entirely from scratch. The wizard comprises 8 parts: Project Overview, Imagery Selection, Project Boundary, Plot Generation, Sample Design, Survey Questions, Survey Rules, and finally Review Project. 
+
+You can navigate between the different parts of the wizard using the progress bar at the top of the page or the **[Continue]** and **[Back]** buttons at the bottom of the page. You can also click **[Save Draft]** to save your progress and return to the wizard later. The **[Exit]** button will take you back to your Institution page without saving any changes you have made in the wizard. 
+
+Each of these parts are described in detail in the following sections.
 
 .. figure:: ../_images/project2.png
     :alt: The Project Wizard
     :align: center
     :width: 70%
 
-.. TODO: Replace image 
-
-Each of these parts is described in detail in the following sections. You can navigate between the different parts of the wizard using the tabs at the top of the page or the **[Continue]** and **[Back]** buttons at the bottom of the page. You can also click **[Save Draft]** to save your progress and return to the wizard later. The **[Exit]** button will take you back to your Institution page without saving any changes you have made in the wizard.
-
-.. TODO: Add image 
+.. TODO: Replace image of all of the steps
+.. Note: removed image project2-1.png when updating documentation for the new UI 
 
 .. _templates:
 
 Use a Project Template (Optional)
 ---------------------------------
 
-This feature is used to copy all the information—including project info, area, and sampling design—from an existing published project to a new project. This is useful if you have an existing project you want to duplicate for another year or location, or if you are iterating through project design. For a template, you may use any available published or closed project from your institution. You cannot use deleted projects. You cannot use another institution’s private project but you can use another institution’s public project (any website visitor or CEO user). For more on project privacy settings, see **Visibility** below.
+This feature is used to copy all the information—including project info, area, and sampling design—from an existing published project to a new project. This is useful if you have an existing project you want to duplicate for another year or location, or if you are iterating through project design. For a template, you may use any available published or closed project from your institution. You cannot use deleted projects. You cannot use another institution’s private project but you can use another institution’s public project (any website visitor or CEO user). For more on project privacy settings, see **Visibility**.
 
 - Click on the **Show Public Projects** checkbox if you would like to view all public projects in CEO that you can use as a template. If you do not check this box, you will only see your institution’s projects.
 
@@ -107,5 +108,6 @@ You can also import an existing Collect Earth desktop project. This is useful if
    :alt: Import Collect Earth Project option in the project wizard.
    :align: center
    :width: 50%
+
 .. TODO: Replace image
 
