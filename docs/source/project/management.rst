@@ -1,38 +1,46 @@
 Project Information Interface
 =============================
 
-If you are navigating back to the **Project Information** (not visiting right after project creation), you can reach this page by finding your Institution on the **Home** page left panel. Click the **[Edit]** icon next to the project name to get to the **Project Information/Review Project** page.
+If you are navigating back to the **Project Information** (not visiting right after project creation), you can reach this page by finding your Institution on the **Institution** page left panel. While in the **Projects** tab, look for your project and click the project name or the **[Edit]** icon to get to the **Review Project** page.
 
-The Project Information Interface has two components: **Project Details** on the left and **Project Management** on the right.
+.. tip:: 
+      
+      If you know any of the words in the project name, you can search for it in the Search bar. You can also sort by Date Created, Plots, or Publication Status.
+
+The Project Information Interface allows you to **review project details**, sorted by each step of the Project Setup wizard, and lets you take **Project Actions**. 
 
 Project Details
 ---------------
 
-The **Project Detail** pane includes an overview of your project, including sample collection design, imagery selection, the AOI boundary, and survey questions. 
+The **Project Details** includes an overview of your project, including Boundary, Imagery Selection, Survey Questions, Survey Plots, Samples, and Survey Rules.
 
-- The **Collection Design** will now show the location of a subset of your plots (a maximum number can be displayed). 
-- The **Plot Design** and **Sample Design** sections will show a summary of the choices you made or the .csv and .shp files you uploaded. 
-- **Survey Questions** shows all the **Survey Cards** you created, along with the corresponding **Component Type, Answers, and Rules.**
+- The **Boundary** will now show the location of a subset of your plots (a maximum number can be displayed). 
+- The **Survey Plots** and **Plot Samples** sections will show a summary of the choices you made or the .csv and .shp files you uploaded. 
+- **Survey Questions** shows all the **Survey Cards** you created, along with the corresponding **Component Type and Answers.**
+- **Survey Rules** shows all rules you've created. This card will be blank if you have not added any Rules.
 - You can preview the **Learning Material** by using the **[View Interpretation Instructions]** button. This feature can be implemented in existing projects by editing the project and adding text to the **Learning Materials** text box.
+.. SH note: we need to add this final "Learning Material" button. I've added a ticket for this (COL-1633) to update soon. 
 
   .. figure:: ../_images/project5-3.png
      :alt: Preview your material by clicking on the View Interpretation Instructions button in the Project Details pane.
      :align: center
      :width: 50%
 
-Project Management
-------------------
+.. TODO: Replace image with updated Review Project Step
 
-The **Project Management** pane includes project publication information and important links to manage your project. 
+Project Actions
+---------------
+
+The **Project Actions** pane includes project publication information and important links to manage your project. 
 
 Publication status
 ^^^^^^^^^^^^^^^^^^
 
-The publication status includes the **Date Created**, **Date Published**, and **Date Closed** for your project. If your project is not published yet, the **Date Published** will not be present. There is also text describing your project status:
+The publication status includes the **Date Created**, **Date Published**, and **Date Closed** for your project. If your project is not published yet, the **Date Published** will read "Draft". There is also text describing your project status:
 
-- Draft Mode projects: This project is in draft mode. Admins can review, edit, and test collecting the project. Publish the project in order for users to begin collection. Any data collected in a Draft Mode project will not be retained.
-- Published projects: This project is published. Users can begin collecting. Limited changes to the project details can be made. Close the project to prevent anymore updates.
-- Closed projects: This project is closed. The project is closed to all changes. Reopen the project for additional collection.
+- **Draft Mode projects:** This project is in draft mode. Admins can review, edit, and test collecting the project. Publish the project in order for users to begin collection. Any data collected in a Draft Mode project will not be retained.
+- **Published projects:** This project is published. Users can begin collecting. Limited changes to the project details can be made. Close the project to prevent anymore updates.
+- **Closed projects:** This project is closed. The project is closed to all changes. Reopen the project for additional collection.
 
 .. tip:: 
       
@@ -69,14 +77,14 @@ External Links
     :alt: The project dashboard.
     :align: center
     :width: 90%
-
+.. TODO: Replace Dashboard pic
 - **QAQC Dashboard:** Clicking on **[QAQC Dashboard]** will take you to the QAQC dashboard. This dashboard is only available if you have implemented QAQC in your project. Learn more about the QAQC dashboard, please see :doc:`/project/qaqcdashboard`. For more detail on how to implement QAQC, please see :doc:`/project/qaqc`.
 
 
 Export Data
 ^^^^^^^^^^^
 
-There are four data download options, **Download Plot Data**, **Download QA/QC Data**, **Download Sample Data**, and **Download Shape Files** as well as the option to **Copy Entire Project**
+There are four data download options, **Download Plot Data**, **Download QA/QC Data**, **Download Sample Data**, and **Download Shape Files** as well as the option to **Copy Project**
 
 .. note:: 
       
@@ -89,19 +97,23 @@ There are four data download options, **Download Plot Data**, **Download QA/QC D
 - **size_m** and **shape** describe the size in meters and the shape (circle or square) of the sample plot.
 - **sample_points** indicates the number of samples in each plot.
 - **email** is the user id (email address) of the person that classified the plot.
+- **admin_review**: This will be TRUE if the survey was answered as part of the Admin Review.
 - **flagged**: This will be FALSE for plots where data was collected. It will be TRUE when a user has flagged the quality of the background map as not good enough to analyze the samples (e.g. due to clouds or poor image resolution).
 
   - Plots can either be flagged or saved by a user, but not both.
   - If a user flags the plot, then goes back and enters data and saves the plot, the plot will not be flagged.
 
 - **flagged_reason**: A user provided reason for flagging the plot.
+- **used_kml**: This will be TRUE if the user downloaded the Plot KML
+- **used_geodash**: This will be TRUE if the user opened the Geo-Dash. (Note: if you have the project set to auto-launch the Geo-Dash, this will always be marked as TRUE)
 - **confidence**: Collected user confidence, if enabled.
 - **collection_time**: date and time the user collected the plot data. Time in UTC.
 - **analysis_duration**: Amount of time, in seconds, the user spent analyzing the plot.
-- **common_securewatch_date**: Most common SecureWatch date used. 
-- **total_securewatch_date**: Number of SecureWatch dates used.
+.. - **common_securewatch_date**: Most common SecureWatch date used. 
+.. - **total_securewatch_date**: Number of SecureWatch dates used.
 
-.. note:: 
+..
+      .. note:: 
      If you used SecureWatch imagery, this will be the date that was most commonly used by the user when classifying the plot. If you did not use SecureWatch imagery, this will be blank. Now that SecureWatch imagery is deprecated, this column will not be populated in new projects.
 
 - If you used a .csv or .shp file for plot design, any additional data columns you uploaded will be preserved in the .csv download. They will be preceded by pl_(column name). 
@@ -122,9 +134,12 @@ Downloaded .csv data from Download Sample Data will have the following columns:
 - **sample_internal_id**: the internal sample ID used by CEO.
 - **lon** and **lat** are the geographic coordinates of the center of your sample points.
 - **email** is the user id (email address) of the person that classified the plot. If the interpreter was not logged in, this field will say "guest".
+- **admin_review**: This will be TRUE if the survey was answered as part of the Admin Review. 
 - **flagged**: This will be FALSE for plots where data was collected and for plots where data has not been collected yet. It will be TRUE when a user has flagged the quality of the background map as not good enough to analyze the samples (e.g. due to clouds or poor image resolution).
 - **collection_time**: The date and time when the user classified the plot. *Time zone is UTC.*
 - **analysis_duration**: Time in seconds that the user took to analyze the plot.
+- **used_geodash**: This will be TRUE if the user downloaded the Plot KML
+- **used_kml**: This will be TRUE if the user opened the Geo-Dash. (Note: if you have the project set to auto-launch the Geo-Dash, this will always be marked as TRUE)
 - **imagery_title**: Name of the Imagery layer that the user had selected when saving the plot.
 - **imagery_attributions**: Any attribution for the imagery used.
 
@@ -142,7 +157,7 @@ Downloaded .csv data from Download Sample Data will have the following columns:
 - If you used a .csv or .shp file for sample plot design, any additional data columns you uploaded will be preserved in the .csv download. They will be preceded by PL_(column name).
 - If you used a .csv or .shp file for sample point design, any additional data columns you uploaded will be preserved in the .csv download. They will be preceded by SMPL_(column name).
 - All the following columns will have information about each of the survey questions. They will be labeled **QUESTION TEXT**, where question text is the literal text of the question.
-- **Guest Interpreters**: If your project allowed guest interpreters (users not registered with an account), their data will be included in both the plot and sample data downloads. This column indicates TRUE if the data was collected by a guest interpreter and FALSE if it was collected by a registered user.
+- **Guest Interpreters**: If your project allowed guest interpreters (users not registered with an account), their data will be included in both the plot and sample data downloads. This column indicates TRUE if the data was collected by a guest interpreter.
 
 **[Download Shape File]** downloads a zip file with two folders: plot-shape-file and sample-shape-file. Each file contains a corresponding shapefile, consisting of .shp, .cpg, .dbf, .prj, and .shx files. Column (feature) information includes:
 
@@ -168,9 +183,12 @@ You will be given three options:
     :align: center
     :width: 70%
 
-When you are finished making any desired changes, select **[Revew]** and **[Update Project]**. You will be asked if you want to clear the collection data. **Unselect the checkbox if you do not want to clear the data**. Then click Confirm. 
+To create the new project copy, agree to the Terms of Service and click **[Copy Project]**. You will automatically be taken to the **Review Project** step. From there, you can navigate to any part of the project setup to make changes to the project. 
 
-.. figure:: ../_images/warning_clear_collection_data1.png
+When you are finished making any desired changes, go to **[Revew Project]** and select **[Update]**. 
+
+.. Warning no longer needed. 
+      .. figure:: ../_images/warning_clear_collection_data1.png
     :alt: Collection data will be cleared to reset the project.
     :align: center
     :width: 90%
@@ -196,7 +214,7 @@ On the project review page, you can copy the DOI reference and look for it on ei
 .. figure:: ../_images/management1.png
    :align: center
    :alt: The project dashboard.
-
+.. TODO: replace DOI image
 
 CEO uploads the following information to Zenodo automatically:
 
