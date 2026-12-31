@@ -8,16 +8,16 @@ If you are an Administrator for an Institution, you can make changes to your Ins
 
 1. If you want to make changes, start by navigating to your Institution’s info page (See :doc:`create`).
 2. You can make changes to the Institution page by clicking **[Edit]** at the top of the page.
-3. You can also delete your Institution by clicking **[Delete]**. 
+3. You can also view the Institution's Dashboard or delete your Institution by clicking **[Delete]**. 
    
    .. warning::
     
-     This action is **PERMANENT**, and your Institution cannot be recovered afterwards. **ALL PROJECTS ASSOCIATED WITH THE INSTITUTION WILL ALSO BE DELETED.**
+     Deleting an Institution is **PERMANENT**, and your Institution cannot be recovered afterwards. **ALL PROJECTS ASSOCIATED WITH THE INSTITUTION WILL ALSO BE DELETED.**
 
 Key Institution components
 --------------------------
 
-More importantly, you can also manage three aspects of your Institution that allow data collection through CEO. These include the **Imagery** available, the data collection **Projects**, and the **Users** associated with the Institution. This information is displayed in three panels on your **Institution’s** info page.
+More importantly, you can also manage three aspects of your Institution that allow data collection through CEO. These include the **Imagery** available, the data collection **Projects**, and the **Users** associated with the Institution. This information is displayed in three panels on the left of your **Institution’s** info page.
 
 1. The **Projects** panel lists your Institution's projects, identifies projects as public or private, and allows you to create new projects. This is discussed in more detail in :doc:`../project/create`.
 2. The **Imagery** tab lists all available imagery. You can add new imagery feeds here as well. For more detail, see :doc:`imagery`.
@@ -32,8 +32,8 @@ As an Administrator, you can manage the projects associated with your Institutio
    :alt: Options in the Projects tab of an Institution.
    :align: center
    :width: 50%
-
-You can create a new project by clicking the **[Create New Project]** button. This will take you to the **Create Project** page, where you can specify the project name, description, and other details. You can also select the imagery and WMS feeds that will be used in the project. For more detail on setting up a project, see :doc:`../project/create`.
+.. TODO: Replace image, showing add new project button, change visibility, and top of the table
+You can create a new project by clicking the **[Add New Project]** button. This will take you to the **Create Project** page, where you can specify the project name, description, and other details. You can also select the imagery and WMS feeds that will be used in the project. For more detail on setting up a project, see :doc:`../project/create`.
 
 Below this, you can see three options for managing your Institution's projects.  
 
@@ -44,77 +44,82 @@ Below this, you can see three options for managing your Institution's projects.
    :align: center
    :width: 50%
 
-2. **[Delete Selected]**: This allows you to delete selected projects from your Institution. You can select multiple projects by checking the boxes next to their names. Once you have selected the projects you want to delete, click the **[Delete Selected]** button. CEO will ask you to confirm your changes. Click **[OK]** to confirm. **PROJECT DELETION IS PERMANENT** and cannot be undone. All data collected in the project will also be deleted, including plots, samples, and answers.
-3. **[Bulk Download Options]**: This allows you to download the data from multiple projects. You can download the data in three formats: Plot Data, Sample Data, and Shapefile. The Plot Data includes all the data collected for each project, the Sample Data includes all the data collected for each project, and the Shapefile includes the spatial data for each project. Click on the button for each of the format(s) you want to download, and CEO will generate a compressed file for you to download. For more information on downloading data, see :doc:`../project/management`.
+1. **[Delete]**: This allows you to delete selected projects from your Institution. You can select multiple projects by checking the boxes next to their names. Once you have selected the projects you want to delete, click the **[Delete Selected]** button. CEO will ask you to confirm your changes. Click **[OK]** to confirm. **PROJECT DELETION IS PERMANENT** and cannot be undone. All data collected in the project will also be deleted, including plots, samples, and answers.
+2. **[Download]**: This allows you to download the data from multiple projects. You can download the data in three formats: Plot Data, Sample Data, and Shapefile. The Plot Data and Sample Data include all the data collected for each project, and the Shapefile includes the spatial data for each project. Click on the button for each of the format(s) you want to download, and CEO will generate a compressed file for you to download. For more information on downloading data, see :doc:`../project/management`.
 
 .. figure:: ../_images/institution5.png
    :alt: Bulk download options.
    :align: center
    :width: 50%
 
-In addition to these options, there are individual options for each project in the list:
+In addition to these options, there are individual options for each project in the list. You may sort the table by clicking on the headers, or use the search bar at the top to find a project by name:
 
 1. **[Selection Checkbox]**: This allows you to select a project for bulk actions, such as deleting or downloading data.
 2. **[Project Visibility Level]**: This indicates the visibility level of the project. The visibility levels are Public, Users, Institution, and Private. You can change the visibility level of a project using the bulk action menu above or in the Project's Management page.
 3. **[Project Name]**: This is the name of the project. Clicking on the project name will take you to the project's data collection page, where you can collect data for the project.
-4. **[Edit]**: This allows you to edit the project details, including the project name, description, and imagery. You can also change the visibility of the project from this page.
-5. **[Delete]**: This allows you to delete the project from your Institution. Clicking this button will prompt you to confirm the deletion. **PROJECT DELETION IS PERMANENT** and cannot be undone. All data collected in the project will also be deleted, including plots, samples, and answers.
-6. **[P]**: Download Plot Data for the project.
-7. **[S]**: Download Sample Data for the project.
-8. **[M]**: Preview the Learning Material for the project.
+4. **[Date Created]**: The date the project was created
+5. **[Total Plots]**: The total number of plots for the project. Note: Simplified Projects will always show "1" here. 
+6. **[Completion %]**: The percentage of the plots that have been answered. 
+7. **[Publication]**: If the project is published or unpublished
+8. **[Edit]**: This allows you to edit the project details, including the project name, description, and imagery. You can also change the visibility of the project from this page.
+9. **[Collect]**: This allows you to go directly to the data collection page
 
 .. figure:: ../_images/institution6.png
    :alt: Project management options.
    :align: center
    :width: 50%
-
+.. TODO: replace this with an image - maybe of the full table? 
 Imagery management
 ------------------
 
 As an Administrator, you can manage the imagery available for your Institution in the **Imagery** tab of your Institution page. You can add new imagery feeds, edit existing imagery feeds, and delete imagery feeds.
 
-At the top of the **Imagery** tab is the **[+ Add New Imagery]** button. This allows you to add a new imagery feed to your Institution. Clicking this button will take you to the **Add Imagery** interface, where you can specify the imagery feed details. For more information on adding imagery, see :doc:`imagery`.
+At the top of the **Imagery** tab is the **[+ Add New Imagery]** button. This allows you to add a new imagery feed to your Institution. Clicking this button will open the **Add Imagery** interface, where you can specify the imagery feed details. For more information on adding imagery, see :doc:`imagery`.
 
 At the top of the page are bulk actions for managing imagery feeds:
 
-1. **[Change Imagery Visibility]**: This allows you to change the visibility of your Institutions imagery feeds. There are two levels of visibility: Public Institution Imagery and Private Institution Imagery. Private Institution imagery feeds are only available to the Institution that created them, even if used for a project open to all CEO users. Public Instituion Imagery feeds are available to anyone collecting data for your project. **USE THIS AT YOUR OWN RISK** If your project is public, the imagery is visible to all users. You can change the visibility of an imagery feed by selecting it from the list and clicking the **[Change Visibility]** button. CEO will ask you to confirm your changes. Click **[OK]** to confirm. 
+1. **[Change Imagery Visibility]**: This allows you to change the visibility of your Institution's imagery feeds. There are two levels of visibility: Public Institution Imagery and Private Institution Imagery. Private Institution imagery feeds are only available to the Institution that created them, even if used for a project open to all CEO users. Public Instituion Imagery feeds are available to anyone collecting data for your project. **USE THIS AT YOUR OWN RISK** If your project is public, the imagery is visible to all users. You can change the visibility of an imagery feed by selecting it from the list and clicking the **[Change Visibility]** button. CEO will ask you to confirm your changes. Click **[OK]** to confirm. 
 2. **[Delete Selected]**: This allows you to delete selected imagery feeds from your Institution. You can select multiple imagery feeds by checking the boxes next to their names. Once you have selected the imagery feeds you want to delete, click the **[Delete Selected]** button. CEO will ask you to confirm your changes. Click **[OK]** to confirm. **IMAGERY DELETION IS PERMANENT** and cannot be undone.
 
 Next to each imagery feed in the list are individual options for managing that feed:
 
 1. **[Selection Checkbox]**: This allows you to select an imagery feed for bulk actions, such as changing visibility or deleting.
-2. **[Imagery Name]**: This is the name of the imagery feed.
-3. **[Edit]**: This allows you to edit the imagery feed details.
-4. **[Delete]**: This allows you to delete the imagery feed from your Institution. Clicking this button will prompt you to confirm the deletion. **IMAGERY DELETION IS PERMANENT** and cannot be undone.
+2. **[Title]**: This is the name of the imagery feed.
+3. **[Created Date]**: This is the date the imagery was added to the Institution
+4. **[Actions]**: This allows you to edit the imagery feed details.
 
 .. figure:: ../_images/institution7.png
    :alt: Imagery management options.
    :align: center
    :width: 50%
+.. TODO: 
 
 Institution user (member) management
 ------------------------------------
 
-As an Administrator, you can add a Collect Earth Online member to the Institution by typing the user's email address into the box and clicking the **[Add User]** button. If you are successful, a pop-up window will notify you that the user has been given the role "Member," and the user's email address will appear in the list of users.
+As an Administrator, you can add a Collect Earth Online user to the Institution by clicking the **[Add User]** button and typing the user's email into the Email Address box. To add more than one user click **[Add User]**. You can adjust the role of each individual new user to be either an Admin or a Member. 
 
-   .. tip::
+.. tip::
    
-      Only email addresses that have already created a CEO account can be added to the Institution.
-   
+   Only email addresses that have already created a CEO account can be added to the Institution.
+
+.. TODO: Add image of the new "Add User" dialogue
+
 There are two roles for users in an Institution: **Admin** and **Member**. The Administrator role allows the user to edit any of the Institution's projects, add and delete imagery, and manage the Institution's Users. The Member role allows the user to collect data in the Institution's projects.
 
-As an Administrator, you can change the role of any user using the drop-down menu and buttons to the right of their email address.
+As an Administrator, you can change the role of any user using the **[Change Role]** option:
 
-1. Click on the drop-down menu to the right of their email address. 
-2. Select **Admin** or **Member**.
-3. Click the **[Update]** button to save your changes. CEO will ask you to confirm your changes. Click **[OK]** to confirm.
-4. You can also remove users from the Institution by clicking on the **[Remove]** button. If you do this, the user will no longer be able to access any of the Institution's projects.  
+1. Select a user via the Selection Checkbox next to their email. You may select more than one user. 
+2. Click the **[Change Role]** button and select **Admin** or **Member**.
+3. The Role for all selected users will automatically update. Users will receive an email that their Role has been updated. 
+4. You can also remove users from the Institution by clicking on the **[Delete]** button. If you do this, the user will no longer be able to access any of the Institution's projects.  
 
 You can approve or reject pending affiliation requests as well.
 
 1. If a user has requested to join your Institution, you will see their email address in the list of users with a status of "**Pending**." 
-2. You can approve this request by clicking the drop-down menu next to their email address and selecting **Admin** or **Member** buttons next to their email address. If you select **Admin**, the user will be given Administrator privileges for the Institution. If you select **Member**, the user will be given member privileges.
-3. You can deny this request by clicking the **[Remove]** button. This will remove the user from the list of pending requests. 
+2. Administrators of the Institution will receive an email notification that a user has requested to join. 
+3. You can approve this request by clicking the box next to their email and changing their role to **Admin** or **Member**. If you select **Admin**, the user will be given Administrator privileges for the Institution. If you select **Member**, the user will be given member privileges.
+4. You can deny this request by clicking the **[Delete]** button. This will remove the user from the list of pending requests. 
 
    .. note::
    
@@ -128,6 +133,8 @@ You can approve or reject pending affiliation requests as well.
 Other Administrator privileges
 ------------------------------
 
-1. As an Administrator, you can review and modify the answers for all plots, including plots labeled by other CEO users. Members of an Institution can only review and modify answers for plots they themselves have labeled. To access this feature, use **Review** toggle for the **Navigate Through** dropdown menu on the **Collection Page**. See :doc:`../project/reviewdata` for more information.
+1. As an Administrator, you can review and modify the answers for all plots, including plots labeled by other CEO users. Members of an Institution can only review and modify answers for plots they themselves have labeled. To access this feature, use the **Admin Review** toggle for the **Navigate Through** dropdown menu on the **Collection Page**. See :doc:`../project/reviewdata` for more information.
 2. As an Administrator you can review Draft Mode projects that you or other Administrators have created. This is discussed further in :doc:`../project/create`.
 3. As an Administrator, you can download collected data from Institution projects. See :doc:`../project/reviewproject`.
+4. Administrators can view statistics for individual users. On the Users tab, click **[View User Stats]**. This will open a modal to see the total projects, average analysis duration, and specific user stats for total plots and speed by project. 
+.. TODO: Add image of the User Stats modal? 

@@ -25,18 +25,19 @@ CEO provides a straightforward way to ask multiple-choice questions. As the most
    .. tip::
        Try to keep the question text below 45 characters so the whole question will be displayed during data collection.
 
-2. Click **[+ Add Survey Question]** to create your first **Survey Card**.
+2. Click **[+ Add New Question]** to create your first **Survey Card**.
 3. You can now add Answers to your question. Answers have two parts: a color and a text box.
 
-   - Click on the **[blue rectangle]** to bring up the **Color Selector.** You can move the color selector dot, use the eyedropper tool, or type in RGB values (0-255). Click off of the color selector when you are done. The color you choose will be associated with the answer. When a data collector selects that answer, any sample points assigned that answer would also be assigned that color to display on the map.
+   - Click on the **[colored rectangle]** to bring up the **Color Selector.** You can move the color selector dot, use the eyedropper tool, or type in RGB values (0-255). Click off of the color selector when you are done. The color you choose will be associated with the answer. When a data collector selects that answer, any sample points assigned that answer would also be assigned that color to display on the map.
 
      .. figure:: ../_images/project28.png
          :alt: The color selector
          :align: center
          :width: 50%
 
-   - You can type your answer into the **Text Box**. 
-   - Click the green **[+]** symbol to add the answer.
+   - You can type your answer into the **Question Text** Box. 
+   - You can also add an Optional **Question Label**. This adds an extra field to the CSV data post-project to help Administrators organize it after collections are completed. Simple, one-word labels are best. 
+   - Click **[Add Another Answer]** to add more answers to the questions. 
       
      .. tip::
          Try to type questions with less than 45 characters and answers with around 15 characters or less so that the full text is displayed during data collection.
@@ -59,10 +60,10 @@ CEO provides a straightforward way to ask multiple-choice questions. As the most
 Delete and edit questions
 -------------------------
 
-You can delete or edit your questions and answers after you create them.
+You can delete or edit your questions and answers after you create them. 
 
-- To delete a question or a specific answer, click on the **[Trashcan]** icon next to the question or answer you would like to delete.
-- To edit a question or an answer, first type your edits into the box, then click the **[Save]** icon next to the edited question or answer.
+- To delete a question or a specific answer, click on the red **[Trashcan]** icon next to the question or answer you would like to delete.
+- To edit a question or an answer, simply type your edits into the text box.
 
 .. figure:: ../_images/project30.png
     :alt: Edit a question
@@ -129,9 +130,9 @@ Clicking the **[Hide Question]** or **[Hide Answer?]** checkboxes will hide the 
 Manipulating the survey cards
 -----------------------------
 
-You can collapse a survey card by clicking the **[-]** symbol in the upper left.
+You can collapse a survey card by clicking the **[^]** symbol in the upper right.
 
-You can change the order of the Survey Cards by clicking the **[blue up & down arrows]** in the top right.
+You can change the order of the Survey Cards by clicking the **[blue up & down arrows]** in the top left.
 
 Types of survey questions
 -------------------------
@@ -157,6 +158,8 @@ The three data types allowed are:
 - **Boolean:** Use this when you have two options for a question (yes/no).
 - **Text:** Use this when you have multiple options which are text strings. They may include letters, numbers, or symbols.
 - **Number:** Use this when you have multiple options that are numbers,  which do not contain letters or symbols.
+
+You can also choose to **Copy Existing Question**. Select a question to copy, including a Parent Answer (if you've selected a Child question), and any child questions, if desired. A copy of the question and answers will be added to the end of the survey with "COPY" at the end of the question. Rename the question, if desired. 
 
 For the **Input** type only, you can choose whether to require an answer during data collection.
 

@@ -4,12 +4,14 @@ Institution set up
 List of Institutions & Institution pages
 ----------------------------------------
 
-A list of all Institutions is displayed on the Home page. If you are logged in, this list is broken into two: **Your Affiliations** and **Other Institutions**. **Your Affiliations** are Institutions to which you belong. Next to each Institution's name is a **[VISIT]** button. Clicking on this will open the Institution page.
+A list of all Institutions is displayed on the Home page in the **Institutions** tab accessed on the left. If you are logged in, this list is broken into two: **Your Affiliations** and **Other Institutions**. **Your Affiliations** are Institutions to which you belong. Under each Institution's name is a **[VISIT]** button. Clicking on this will open the Institution page.
 
 .. figure:: ../_images/joining1.png
     :alt: The VISIT button
     :width: 75%
     :align: center
+
+.. TODO: Replace visit institution image
 
 Request to join an Institution
 ------------------------------
@@ -26,13 +28,13 @@ Creating a new Institution
 
 If your Institution is not yet signed up for CEO, you can create a new Institution. You will need to be signed into your account (click **[Login/Register]** to sign in if you are not already).
 
-1. When you are signed in, navigate to the Home page and click on **[Create New Institution]** on the left panel of the Home page.
+1. When you are signed in, navigate to the Home page and click on **[Add New Institution]** on the left panel of the Home page.
 
 .. figure:: ../_images/institution1.png
     :alt: Button for Institution creation.
     :width: 60%
     :align: center
-
+.. TODO: replace create institution image
 2. Enter your Institution's name, URL, and a brief description of your Institution. These will display on your Institution page.
 3. You can upload a logo from your computer by clicking on **[Browse…]** and navigating to the correct location on your computer.
 4. Click **[Create Institution]** after you have finished entering your information.
@@ -41,3 +43,4 @@ If your Institution is not yet signed up for CEO, you can create a new Instituti
     :alt: Create a new Institution.
     :width: 70%
     :align: center
+.. TODO: replace create institution image
